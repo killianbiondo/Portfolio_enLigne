@@ -80,14 +80,6 @@ export default function Header() {
                             {link.name}
                         </Link>
                     ))}
-                    <a
-                        href="/documents/killian.pdf"
-                        download
-                        className="rounded-lg bg-blue-500 px-5 py-3 text-lg font-semibold text-white transition hover:bg-blue-400"
-                        onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                        Télécharger mon CV
-                    </a>
                 </div>
             )}
         </header>
